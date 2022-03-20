@@ -1,7 +1,3 @@
-Welcome to the deno-csp-satisfyer wiki!
-
-
-# Constraint-Satisfaction-Problem (CSP)
 CPS are a part of artificial intelligence and operations research. They are a representation of mathematical questions, so that a set of objects must satisfy a set of constraints or limitations. Famous problems that can be modelled as a CSP are:
 * [Eight Queens Puzzle](https://en.wikipedia.org/wiki/Eight_queens_puzzle)
 * [Map Coloring Problem](https://en.wikipedia.org/wiki/Graph_coloring)
